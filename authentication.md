@@ -1,6 +1,10 @@
 # 🔐 Authentication Methods
 
+
 Authentication is the process of verifying the identity of a user or system.
+
+
+![Image 1](img1.png)
 
 ---
 
@@ -8,6 +12,8 @@ Authentication is the process of verifying the identity of a user or system.
 It ensures that only authorized users can access a system.
 
 ---
+
+![Image 2](img2.png)
 
 ## 🔑 Types of Authentication
 
